@@ -1,5 +1,5 @@
 import random
-print("Welcome to Paper, Rock, Scissors\nChoose your throw")
+print("Welcome to Rock, Paper, Scissors\nChoose your throw")
 user_sel=input()
 user_sel=user_sel.lower()
 validthrows = ['rock', 'paper', 'scissors']
